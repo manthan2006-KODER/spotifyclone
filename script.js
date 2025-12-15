@@ -28,7 +28,7 @@ document.querySelectorAll(".card").forEach(card => {
     card.addEventListener("click", () => {
         const id = card.getAttribute("data-id");
         const songSrc = songs[id];
-
+        alert("Playing song...");
         if (songSrc) {
             playerContainer.style.display = "block"; // Show player when clicked
             audio.src = songSrc;

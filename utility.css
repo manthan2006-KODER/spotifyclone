@@ -1,0 +1,150 @@
+.musici {
+    background-size: cover;
+    background-position: center;
+    /* centers the image */
+    background-repeat: no-repeat;
+    /* prevents tiling */
+    border : none;
+    border-radius: 8px;
+    margin: 0px 15px;
+    
+}
+.card {
+    width: 160px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+     margin-right: 43px; 
+     color: white;
+}
+.pr{
+    color:rgb(252, 253, 254);
+    border: 2px solid black;
+}
+.mu {
+    width: 100%;       /* FIXED */
+    height: 180px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+}
+html, body {
+    width: 100%;
+    overflow-x: hidden;
+    background: #000;
+}
+
+.info {
+    /* margin-top: 8px; */
+    color: rgb(252, 253, 254);
+    /* font-size: 16px; */
+    /* border: 2px solid black; */
+    height: 120px;
+    width: 180px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 5px;
+    margin-left: 16px;
+}
+.singers{
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    overflow-x: scroll;
+}
+
+.singer-card {
+    width: 160px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    margin:15px 15px;
+    text-align: left;
+}
+.singer-img {
+    width: 115%;
+    height: 80%;
+    background-size: cover;
+    background-position: center;
+    border-radius: 140px;
+}
+/* .snamee{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 4px;
+} */
+ /* #snamee p{
+    color: white;
+    font-size: 16px;
+    margin: 8px 0 0 0;
+ } */
+  .singer-card p{
+   font-size: 15px; 
+  }
+  .song{
+    color: white;
+  }
+  .singer{
+    color:white;
+  }
+  body{
+    background-color: black;
+  }
+/* Audio Player Theme */
+audio {
+    background: #000; /* Spotify dark */
+    color: #1DB954; /* Optionally change button color */
+}
+
+/* Chrome / Edge / Opera */
+audio::-webkit-media-controls-panel {
+    background-color: #1a1a1a !important;
+    color:aliceblue
+}
+
+audio::-webkit-media-controls-timeline {
+    /* background-color: #333 !important; 
+    border-radius: 12px;
+    width: 150px; */
+     height: 12px; /* makes the bar thicker */
+    background-color: #444 !important;
+    border-radius: 10px;
+    margin: 0 10px;
+    width: 20px;
+}
+audio::-webkit-media-controls-play-button {
+    background-color: rgb(4, 252, 30) !important;
+    border-radius: 50%;
+}
+
+audio::-webkit-media-controls-current-time-display,
+audio::-webkit-media-controls-time-remaining-display {
+    color: #ffffff !important;
+    padding-right:6px;
+}
+
+/* Firefox – limited customization */
+/* audio::-moz-progress-bar {
+    background-color: #1DB954 !important;
+} */
+/* Hide scrollbars globally */
+* {
+    scrollbar-width: none !important; /* Firefox */
+}
+
+*::-webkit-scrollbar {
+    display: none !important; /* Chrome, Edge, Safari */
+}
+
+/* Also force no overflow gaps */
+html, body {
+    overflow-x: hidden !important;
+    background: #000;
+}
+.spotify-iframe, iframe {
+    background: transparent !important;
+}

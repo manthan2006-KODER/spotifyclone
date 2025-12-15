@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0px 0px;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .parent {
+            display: flex;
+        }
+
+        .left {
+            border: 2px solid;
+            width: 30vw;
+            height: 100vh;
+            margin: 0 2px;
+            display: flex;
+            background-color: black;
+            color: white;
+        }
+
+        .right {
+            border: 2px solid;
+            width: 70vw;
+            height: 100vh;
+            margin: 0 2px;
+            display: flex;
+            flex-direction: row;
+        }
+
+        .nav {
+            width: 100vw;
+            height: 12vh;
+            border: 2px solid;
+            margin: 0;
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            background-color: black;
+            color: white;
+        }
+
+        .logo {
+            margin: 0px 2px;
+            position: relative;
+            left: 5px
+        }
+
+        .logo path {
+            fill: white
+        }
+
+        .home {
+            width: 35px;
+            height: 33px;
+        }
+
+        .home path {
+            fill: white
+        }
+
+        .sb {
+            width: 350px;
+            height: 30px;
+            border-radius: 4px;
+            position: relative;
+            left: 20px
+        }
+
+        .nleft {
+            display: flex;
+            justify-self: flex-end;
+            gap: 12px;
+            width: 65vw;
+            font-size: 18px;
+            cursor: pointer;
+            justify-content: end;
+            align-items: center;
+            position: relative;
+            left: 20px;
+        }
+
+        .log {
+            background-color: aliceblue;
+            color: black;
+            border: 1px solid aliceblue;
+            border-radius: 15px;
+            height: 40px;
+            width: 65px;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .search-box {
+            position: relative;
+            width: 260px;
+            display: flex;
+            align-items: center;
+        }
+
+        .search-box .sb {
+            width: 260px;
+            padding-left: 20px;
+            height: 38px;
+            border: none;
+            background: rgb(218, 220, 221);
+            color: rgb(16, 11, 11);
+            font-size: 14px;
+            outline: none;
+            text-align: center;
+            background-image: url("data:image/svg+xml;utf8,<svg fill='gray' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'><path d='M10 2a8 8 0 105.293 14.293l4.147 4.147 1.414-1.414-4.147-4.147A8 8 0 0010 2zm0 2a6 6 0 110 12 6 6 0 010-12z'/></svg>");
+            background-size: 18px;
+            background-repeat: no-repeat;
+            background-position: 10px center;
+        }
+
+        .lib {
+            display: flex;
+            flex-direction: column;
+            gap: 27px;
+            margin: 2px 2px;
+            width: 100%;
+        }
+
+        .pbtn {
+            width: 40px;
+            height: 40px;
+            background-color: transparent;
+            border: none;
+            border-radius: 12px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            margin: 2px 8px;
+        }
+
+        .pbtn:hover {
+            background-color: #3f3f3f60;
+        }
+
+        .head {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 70px;
+        }
+
+        .yl {
+            font-size: 19px;
+            margin: 2px 8px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .plussvg {
+            width: 25px;
+        }
+
+        .cp {
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: flex-start;
+            background-color: rgba(72, 73, 73, 0.718);
+            height: 120px;
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        .Playlist:hover {
+            background-color: rgba(0, 0, 0, 0.73);
+            color: white;
+        }
+
+        .Playlist {
+            border: none;
+            cursor: pointer;
+            border-radius: 8px;
+            width: 125px;
+            height: 40px;
+            padding: 5px 1px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 12px 7px;
+        }
+
+        .cpt {
+            font-size: 20px;
+            margin: 8px 12px;
+        }
+
+        .scpt {
+            font-size: 18px;
+            margin: 7px 12px;
+        }
+
+        .fp {
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: flex-start;
+            background-color: rgba(72, 73, 73, 0.718);
+            height: 120px;
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        .fpt {
+            font-size: 20px;
+            margin: 8px 12px;
+        }
+
+        .sfpt {
+            font-size: 18px;
+            margin: 7px 12px;
+        }
+
+        .Podcast {
+            border: none;
+            cursor: pointer;
+            border-radius: 8px;
+            width: 125px;
+            height: 40px;
+            padding: 5px 1px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 12px 7px;
+        }
+
+        .Podcast:hover {
+            background-color: rgba(0, 0, 0, 0.73);
+            color: white;
+        }
+
+        .ll {
+            width: 22vw;
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+            margin: 0px 8px;
+        }
+
+        .lang {
+            width: 30%;
+            height: 35px;
+            border: none;
+            border-radius: 8px;
+            display: flex;
+            gap: 13px;
+            align-items: center;
+            font-size: 18px;
+        }
+
+        .lang:hover {
+            background-color: rgba(0, 0, 0, 0.73);
+            color: white;
+        }
+
+        .eng {
+            width: 22px;
+            height: 22px;
+            position: relative;
+            left: 5px;
+        }
+
+        div.lang_btn {
+            margin: 0px 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        .pr {
+            border: 2px solid;
+            width: 100%;
+            height: 43%;
+            display: flex;
+            overflow-x: scroll;
+        }
+
+        .pr::-webkit-scrollbar {
+            display: none;
+        }
+
+        .mu {
+            flex-shrink: 0;
+            border: 2px solid;
+            height: 90%;
+            width: 20%;
+            margin: 8px 4px;
+            display: flex;
+            flex-direction: column;
+            background-color: #121212;
+            color: white;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .mu .cover {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .mu .info {
+            padding: 8px;
+        }
+
+        .mu .info h1 {
+            font-size: 16px;
+            margin-bottom: 4px;
+        }
+
+        .mu .info p {
+            font-size: 13px;
+            color: #b3b3b3;
+        }
+
+        .one .cover {
+            background-image: url(https://i.scdn.co/image/ab67616d00001e0237624412a125715f02c58151);
+        }
+
+        .two .cover {
+            background-image: url(https://i.scdn.co/image/ab67616d00001e02ba52c35bca6b280c7a9233ce);
+        }
+
+        .three .cover {
+            background-image: url(https://i.scdn.co/image/ab67616d00001e0205be603d0ab07ff5b195554e);
+        }
+
+        .four .cover {
+            background-image: url(https://i.scdn.co/image/ab67616d00001e029e012a63ed996813dff3435e);
+        }
+
+        .five .cover {
+            background-image: url(https://i.scdn.co/image/ab67616d00001e0269ecc359541c8a49aae7716f);
+        }
+
+        .six .cover {
+            background-image: url(https://i.scdn.co/image/ab67616d00001e020a47bbe7141fdfe0eb2cdba7);
+        }
+    </style>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="utility.css">
+</head>
+
+<body>
+    <div class="nav">
+        <!-- your logo and nav content here (unchanged) -->
+    </div>
+
+    <div class="parent">
+        <div class="left">
+            <!-- left sidebar content (unchanged) -->
+        </div>
+
+        <div class="right">
+            <div class="pr">
+                <div class="mu one musici">
+                    <div class="cover"></div>
+                    <div class="info">
+                        <h1>Tere Liye</h1>
+                        <p>Atif Aslam, Shreya Goshal</p>
+                    </div>
+                </div>
+
+                <div class="mu two musici">
+                    <div class="cover"></div>
+                    <div class="info">
+                        <h1>Song 2</h1>
+                        <p>Artist 2</p>
+                    </div>
+                </div>
+
+                <div class="mu three musici">
+                    <div class="cover"></div>
+                    <div class="info">
+                        <h1>Song 3</h1>
+                        <p>Artist 3</p>
+                    </div>
+                </div>
+
+                <div class="mu four musici">
+                    <div class="cover"></div>
+                    <div class="info">
+                        <h1>Song 4</h1>
+                        <p>Artist 4</p>
+                    </div>
+                </div>
+
+                <div class="mu five musici">
+                    <div class="cover"></div>
+                    <div class="info">
+                        <h1>Song 5</h1>
+                        <p>Artist 5</p>
+                    </div>
+                </div>
+
+                <div class="mu six musici">
+                    <div class="cover"></div>
+                    <div class="info">
+                        <h1>Song 6</h1>
+                        <p>Artist 6</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
